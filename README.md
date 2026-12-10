@@ -241,8 +241,10 @@ WebClient를 도입했지만 분석 결과를 수신한 뒤 저장하기 위해 
 
 ## 9. 학습 코드와 검증 자료
 
-- [정리한 포트폴리오 노트북](./RoBERTa_ABSA_portfolio.ipynb): 원본의 핵심 학습 흐름, 저장 기록의 출처, 원문 없는 지연시간 재계산 코드
-- [검증 보고서](./verification_report.html): 지표·데이터 수 대조, 불일치 항목, 재실행 한계, 원본 식별용 SHA-256
+- [ABSA 모델 학습 노트북](./notebooks/RoBERTa_ABSA_portfolio.ipynb): 원본의 핵심 학습 흐름, 저장 기록의 출처, 원문 없는 지연시간 재계산 코드
+- [검증 보고서](./docs/verification_report.html): 지표·데이터 수 대조, 불일치 항목, 재실행 한계, 원본 식별용 SHA-256
+- [GPT-4o-mini 측정 기록](./benchmarks/gpt4o_mini_absa_latency.csv)
+- [RoBERTa 측정 기록](./benchmarks/roberta_absa_latency.csv)
 
 노트북은 핵심 전처리·토큰화·학습 설정을 유지하면서 비공개 경로, 매장 식별정보, 리뷰 원문, 기존 출력·위젯 메타데이터와 중복 실험을 제외했습니다. 공개 자료에는 원본 리뷰와 학습 CSV를 포함하지 않습니다.
 
